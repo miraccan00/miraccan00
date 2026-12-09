@@ -5,11 +5,11 @@
 
 ### Blog Posts
 <!-- BLOG-POST-LIST:START -->
-- [Helm Chart Standardı Nedir? Kubernetes&#39;te Ekipler İçin Values Şeması, Chart Versiyonlama ve Release Yönetimi](https://miraccanyilmaz.me/blog/helm-chart-standards-teams/)
-- [Distributed Tracing Nedir? Kubernetes&#39;te OpenTelemetry ve Jaeger, Context Propagation ve Head/Tail Sampling](https://miraccanyilmaz.me/blog/opentelemetry-jaeger-distributed-tracing/)
-- [ELK mi Loki mi? Self-Hosted Kubernetes İçin Log Altyapısı Kararı: Aynı Logları İkisine Birden Gönderdim](https://miraccanyilmaz.me/blog/elk-vs-loki-kubernetes-logging/)
-- [Kubernetes RBAC Nedir? Role, Binding ve kubectl auth can-i, rbac-tool, kubectl-who-can ile En Az Yetki Denetimi](https://miraccanyilmaz.me/blog/kubernetes-rbac-least-privilege/)
-- [OpenCost Nedir? Kubernetes Maliyet Dağılımı, Idle Maliyet ve VPA ile Right-Sizing, Yerel Cluster&#39;da](https://miraccanyilmaz.me/blog/kubernetes-cost-opencost/)
+- [DevOps&#39;ta AI Agent Nedir? Kubernetes&#39;e Nasıl Bağlanır?](https://miraccanyilmaz.me/blog/ai-agents-for-devops-kubernetes/)
+- [Helm Chart Standardı Nedir? Values Şeması ve Versiyonlama](https://miraccanyilmaz.me/blog/helm-chart-standards-teams/)
+- [Distributed Tracing Nedir? OpenTelemetry ve Jaeger Rehberi](https://miraccanyilmaz.me/blog/opentelemetry-jaeger-distributed-tracing/)
+- [ELK mi Loki mi? Kubernetes İçin Log Altyapısı Seçimi](https://miraccanyilmaz.me/blog/elk-vs-loki-kubernetes-logging/)
+- [Kubernetes RBAC Nedir? En Az Yetki Denetimi Nasıl Yapılır](https://miraccanyilmaz.me/blog/kubernetes-rbac-least-privilege/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Connect with me:
