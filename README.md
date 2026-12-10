@@ -6,10 +6,10 @@
 ### Blog Posts
 <!-- BLOG-POST-LIST:START -->
 - [DevOps&#39;ta AI Agent Nedir? Kubernetes&#39;e Nasıl Bağlanır?](https://miraccanyilmaz.me/blog/ai-agents-for-devops-kubernetes/)
-- [Helm Chart Standardı Nedir? Values Şeması ve Versiyonlama](https://miraccanyilmaz.me/blog/helm-chart-standards-teams/)
+- [Helm Chart Best Practices: Ekipler İçin Şema ve Sürüm](https://miraccanyilmaz.me/blog/helm-chart-standards-teams/)
 - [Distributed Tracing Nedir? OpenTelemetry ve Jaeger Rehberi](https://miraccanyilmaz.me/blog/opentelemetry-jaeger-distributed-tracing/)
 - [ELK mi Loki mi? Kubernetes İçin Log Altyapısı Seçimi](https://miraccanyilmaz.me/blog/elk-vs-loki-kubernetes-logging/)
-- [Kubernetes RBAC Nedir? En Az Yetki Denetimi Nasıl Yapılır](https://miraccanyilmaz.me/blog/kubernetes-rbac-least-privilege/)
+- [Kubernetes RBAC Denetimi: Kim Aslında cluster-admin?](https://miraccanyilmaz.me/blog/kubernetes-rbac-least-privilege/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Connect with me:
