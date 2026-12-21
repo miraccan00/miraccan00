@@ -5,11 +5,11 @@
 
 ### Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Agent Sandbox Nedir? Kubernetes&#39;te AI Agent Korumaları](https://miraccanyilmaz.me/blog/ai-agent-guardrails-kubernetes/)
 - [kagent Nedir? Kubernetes&#39;te AI Agent, Google ADK ve A2A](https://miraccanyilmaz.me/blog/kagent-adk-a2a-kubernetes/)
 - [K8sGPT Nedir? Analyzer&#39;lar, --anonymize ve MCP Sunucusu](https://miraccanyilmaz.me/blog/ai-kubernetes-troubleshooting-k8sgpt/)
 - [Kubernetes MCP Sunucusu Nedir? read_only, Onay ve RBAC](https://miraccanyilmaz.me/blog/kubernetes-mcp-server-rbac/)
 - [kubectl-ai Nedir? Kubernetes İçin AI Asistanı ve MCP Modu](https://miraccanyilmaz.me/blog/kubectl-ai-kubernetes-assistant/)
-- [DevOps&#39;ta AI Agent Nedir? Kubernetes&#39;e Nasıl Bağlanır?](https://miraccanyilmaz.me/blog/ai-agents-for-devops-kubernetes/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Connect with me:
