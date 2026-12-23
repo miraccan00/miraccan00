@@ -5,11 +5,11 @@
 
 ### Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [k3s Nedir? k3s vs kind vs kubeadm ve İçinde Gelenler](https://miraccanyilmaz.me/blog/k3s-explained/)
 - [Agent Sandbox Nedir? Kubernetes&#39;te AI Agent Korumaları](https://miraccanyilmaz.me/blog/ai-agent-guardrails-kubernetes/)
 - [kagent Nedir? Kubernetes&#39;te AI Agent, Google ADK ve A2A](https://miraccanyilmaz.me/blog/kagent-adk-a2a-kubernetes/)
 - [K8sGPT Nedir? Analyzer&#39;lar, --anonymize ve MCP Sunucusu](https://miraccanyilmaz.me/blog/ai-kubernetes-troubleshooting-k8sgpt/)
 - [Kubernetes MCP Sunucusu Nedir? read_only, Onay ve RBAC](https://miraccanyilmaz.me/blog/kubernetes-mcp-server-rbac/)
-- [kubectl-ai Nedir? Kubernetes İçin AI Asistanı ve MCP Modu](https://miraccanyilmaz.me/blog/kubectl-ai-kubernetes-assistant/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Connect with me:
