@@ -5,11 +5,11 @@
 
 ### Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Fleet Nedir? Rancher GitOps Motoru ve Argo CD&#39;den Farkı](https://miraccanyilmaz.me/blog/fleet-gitops-rancher/)
 - [RKE2 Nedir? k3s&#39;ten Farkı, CIS Profili ve HA Kurulum](https://miraccanyilmaz.me/blog/rke2-explained/)
 - [Rancher Nedir? Helm ile Kurulum ve Cluster Import Etmek](https://miraccanyilmaz.me/blog/rancher-explained-install/)
 - [k3s Nedir? k3s vs kind vs kubeadm ve İçinde Gelenler](https://miraccanyilmaz.me/blog/k3s-explained/)
 - [Agent Sandbox Nedir? Kubernetes&#39;te AI Agent Korumaları](https://miraccanyilmaz.me/blog/ai-agent-guardrails-kubernetes/)
-- [kagent Nedir? Kubernetes&#39;te AI Agent, Google ADK ve A2A](https://miraccanyilmaz.me/blog/kagent-adk-a2a-kubernetes/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Connect with me:
